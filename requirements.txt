@@ -1,0 +1,21 @@
+# Core ML
+torch>=2.2.0
+transformers>=4.44.0
+datasets>=2.20.0
+accelerate>=0.33.0
+peft>=0.12.0
+trl>=0.9.6
+sentencepiece>=0.2.0
+safetensors>=0.4.3
+huggingface_hub>=0.24.0
+
+# Utilities
+numpy>=1.26.0
+pandas>=2.2.0
+tqdm>=4.66.0
+scikit-learn>=1.5.0
+
+# Eval
+evaluate>=0.4.2
+sacrebleu>=2.4.0
+rouge-score>=0.1.2
